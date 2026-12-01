@@ -19,10 +19,14 @@ keywords:
   - payment services
   - willingness to pay
 preferred-citation:
-  type: unpublished
+  type: report
   title: "AI agents and digital payment competition: implications for Bitcoin and stablecoin services"
   authors:
     - family-names: "Rudd"
       given-names: "Murray A."
       orcid: "https://orcid.org/0000-0001-9533-5070"
   year: 2026
+  institution:
+    name: "Futures Insight Research Ltd."
+  doi: "10.2139/ssrn.7730778"
+  url: "https://doi.org/10.2139/ssrn.7730778"

@@ -1,6 +1,6 @@
 # AI agents and digital payment competition: implications for Bitcoin and stablecoin services
 
-Replication materials for the working paper by **Murray A. Rudd**, Futures Insight Research Ltd. The experiment examines how three model configurations implement an operator’s payment instructions when buying a $1.00 API response. Unlabeled offers vary in fees, risk of loss on a reserve, recovery after non-delivery, authority to release funds, and identity disclosure.
+Replication materials for the [SSRN working paper](https://doi.org/10.2139/ssrn.7730778) by **Murray A. Rudd**, Futures Insight Research Ltd. The experiment examines how three model configurations implement an operator’s payment instructions when buying a $1.00 API response. Unlabeled offers vary in fees, risk of loss on a reserve, recovery after non-delivery, authority to release funds, and identity disclosure.
 
 Sol, Qwen, and Claude each received the same offers under a reference mandate, a cost-focus mandate, and a funds-protection mandate. Of 1,602 first attempts, 1,597 yielded valid choices and five ended in service errors. Prediction accuracy on reserved offers ranged from 87.5% to 100%. Only Qwen and Claude under the reference mandate met the study’s criteria for reporting monetary tradeoffs. The Bitcoin and stablecoin scenarios apply the fitted relationships to specified service terms. The experiment did not include payment brand names or execute transfers.
 
@@ -33,18 +33,21 @@ The earlier, one-model study has its own [replication repository](https://github
 
 Please cite the paper and identify replication-package version 1.0.0 and the commit used.
 
-> Rudd, Murray A. (2026). *AI agents and digital payment competition: implications for Bitcoin and stablecoin services*. Working paper. Futures Insight Research Ltd.
+> Rudd, Murray A. (2026). *AI agents and digital payment competition: implications for Bitcoin and stablecoin services*. SSRN working paper. [10.2139/ssrn.7730778](https://doi.org/10.2139/ssrn.7730778).
 
 ```bibtex
-@unpublished{Rudd2026DigitalPaymentCompetition,
+@techreport{Rudd2026DigitalPaymentCompetition,
   author = {Rudd, Murray A.},
   title = {{AI} agents and digital payment competition: implications for {Bitcoin} and stablecoin services},
   year = {2026},
-  note = {Working paper, Futures Insight Research Ltd.}
+  institution = {Futures Insight Research Ltd.},
+  type = {SSRN working paper},
+  doi = {10.2139/ssrn.7730778},
+  url = {https://doi.org/10.2139/ssrn.7730778}
 }
 ```
 
-[CITATION.cff](CITATION.cff) supplies the software metadata and preferred paper citation. The manuscript is being prepared for SSRN. A paper DOI can be added once assigned.
+[CITATION.cff](CITATION.cff) supplies the software metadata and preferred paper citation.
 
 ## License
 

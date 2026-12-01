@@ -12,7 +12,7 @@ in earlier revisions of this repository.
 The software license does not relicense archived model-provider responses,
 third-party libraries, separately published papers, or other third-party
 material. Applicable source-specific rights and terms remain in force. The
-manuscript will be hosted separately on SSRN.
+manuscript is available on [SSRN](https://doi.org/10.2139/ssrn.7730778).
 
 ## Research citation
 
